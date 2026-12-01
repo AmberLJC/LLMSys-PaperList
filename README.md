@@ -485,6 +485,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [Kairox](https://www.usenix.org/conference/osdi26/presentation/jiang-yapeng): Adaptive GPU-CPU Hybrid LLM Inference via Online Neuron Balancing | OSDI' 26
 - [StriaTrace](https://www.usenix.org/conference/osdi26/presentation/wu-haonan): Efficient Tracing and Diagnosis for Online LLM Inference | OSDI' 26
 - [MOSAIC](https://arxiv.org/abs/2610.25431): Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers — learns per-layer KV-cache budgets for token-eviction methods via multi-objective NAS
+- [The FastPath KV-Cost Router](https://doi.org/10.5281/zenodo.24712130): Measurement of request routing by estimated time to first token, with a gateway hold, against llm-d, the vLLM router, the SGLang router and NVIDIA Dynamo on stock vLLM | Zenodo 2026, FastPathLabs
 
 #### Agent Systems
 
