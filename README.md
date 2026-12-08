@@ -582,6 +582,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [Achieving Cloud-Grade SLOs for Local Mixture-of-Experts Inference through CPU–GPU Hybrid Design](https://www.usenix.org/conference/osdi26/presentation/wang-wenxin) | OSDI' 26
 - [Unleash All Cores](https://www.usenix.org/conference/osdi26/presentation/sang): Asymmetry-Aware Scalable DNN Inference on Mobile CPUs | OSDI' 26
 - [Unlocking the Edge deployment and ondevice acceleration of multi-LoRA enabled one-for-all foundational LLM](https://arxiv.org/abs/2604.18655): LoRAs as runtime inputs to a single frozen graph, concurrent multi-stream decoding and draft-free self-speculative decoding on mobile NPUs | ACL Findings' 26
+- [One Token Late](https://doi.org/10.5281/zenodo.24913809): Splitting a Language Model Across Home Computers with One Network Exchange per Token | DeepNile
 
 
 #### System Efficiency Optimization - Model Co-design
