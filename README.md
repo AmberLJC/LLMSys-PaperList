@@ -15,8 +15,6 @@ AI-for-systems (5 → 16) and edge (2 → 14).
 
 ![Papers per sub-area, 2024-2026](trends/fig_landscape.png)
 
-![Composition shift](trends/fig_area_shift.png)
-
 The fastest-rising techniques by share of the year's papers: **agentic / multi-agent** (1.0% → 13.1%),
 **compiler / kernel / megakernel** (0.0% → 10.2%), **speculative decoding** (1.0% → 5.7%),
 **sparse attention** (1.0% → 4.5%) and **energy / power** (1.0% → 3.3%).
@@ -36,8 +34,10 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
     - [Agent Systems](#agent-systems)
     - [Serving at the edge](#serving-at-the-edge)
     - [System Efficiency Optimization - Model Co-design](#system-efficiency-optimization---model-co-design)
+    - [Systems for Emerging Model Architectures](#systems-for-emerging-model-architectures)
   - [Multi-Modal Training Systems](#multi-modal-training-systems)
   - [Multi-Modal Serving Systems](#multi-modal-serving-systems)
+  - [World Model & Embodied AI Systems](#world-model--embodied-ai-systems)
 - [LLM for Systems](#llm-for-systems)
 - [Industrial LLM Technical Report](#industrial-llm-technical-report)
 - [ML Conferences](#ml-conferences)
@@ -171,6 +171,26 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 <summary><b>Before 2024</b></summary>
 
 - [An Adaptive Placement and Parallelism Framework for Accelerating RLHF Training](https://arxiv.org/pdf/2312.11819) | Ant
+- [Di-PS](https://www.usenix.org/conference/nsdi26/presentation/li-shengwei): System-Algorithm Co-Design for Asynchronous and Heterogeneous Cross-cluster LLM Training at Scale | NSDI' 26
+- [HeteCCL](https://www.usenix.org/conference/nsdi26/presentation/hei): Synthesizing Near-Optimal Collective Communication Schedules for Heterogeneous GPU Clusters | NSDI' 26
+- [FAST](https://www.usenix.org/conference/nsdi26/presentation/lei-yiran): An Efficient Scheduler for All-to-All GPU Communication | NSDI' 26
+- [CrystalLLM](https://doi.org/10.1145/3830418.3843852): Faithful LLM Training Emulation with a Few GPUs | SOSP' 26
+- [UBEP](https://arxiv.org/abs/2607.06202): Re-architecting Expert Parallelism Communication Library for Production Superpods | Huawei | SIGCOMM' 26
+- [Architecting for Hardware Diversity](https://arxiv.org/abs/2610.22230): Meta's End-to-End Co-Design for High-Performance AI Training on AMD GPUs (recommendation model case study) | Meta | MICRO' 26
+- [Factored Gossip DiLoCo](https://arxiv.org/abs/2606.22768): Reducing Blocking Communication in DiLoCo | ICML' 26
+- [DMuon](https://arxiv.org/abs/2606.27153): Efficient Distributed Muon Training with Near-Adam Overhead
+- [Libra](https://arxiv.org/abs/2607.23250): Taming Attention Workload Skew in Long-Context LLM Training with Bounded Sequence Pool
+- [StrataCL](https://arxiv.org/abs/2607.26444): Fabric-Native Communication Library for Production Supernodes
+- [Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training](https://arxiv.org/abs/2609.14306): Bounding expert dispatch, vocabulary projection, checkpoint-boundary, and optimizer-state memory | Salesforce
+- [Mixture-of-Kittens](https://arxiv.org/abs/2609.36070): MoE Megakernel for Training on NVL72s
+- [MegaFlux](https://arxiv.org/abs/2610.00671): Skew-Resilient MoE Megakernels via Pipelined Expert Replication
+- [BaGuaLu-2](https://arxiv.org/abs/2610.23064): Taming Dynamic Memory Fluctuation for Efficient MoE Model Training over 10,000 GPUs
+- [Generalized Tensor Parallelism](https://arxiv.org/abs/2611.32057): Unifying data, tensor, sequence, context parallelism and FSDP for Trillion-Parameter LLM Training at 10+ EFLOP/s
+- [NexTron](https://arxiv.org/abs/2612.20313): RAM-centric training engine that keeps persistent model states in host memory | Physion Labs
+- [ETH](https://www.usenix.org/conference/nsdi27/presentation/yu-mianjie): Data-Balanced Heterogeneous Pipeline Parallelism for Training Large Models | NSDI' 27
+- [Asynchrony-Resilient Collective Communication for Distributed Deep Learning](https://www.usenix.org/conference/nsdi27/presentation/yang-yifan) | NSDI' 27
+- [AICCL](https://www.usenix.org/conference/nsdi27/presentation/liu-ximeng): Pushing the Quality-Scalability-Flexibility Frontier in Collective Communication via Learning | NSDI' 27
+- [NVIDIA Spectrum-X](https://www.usenix.org/conference/nsdi27/presentation/khashab): Hardware-Accelerated Multiplane Networking for Large-Scale AI Training | NSDI' 27
 
 </details>
 
@@ -223,6 +243,33 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 
 - [Oobleck:](https://arxiv.org/abs/2309.08125) Resilient Distributed Training of Large Models Using Pipeline Templates | SOSP' 23
 - [GEMINI:](https://dl.acm.org/doi/10.1145/3600006.3613145) Fast Failure Recovery in Distributed Training with In-Memory Checkpoints | SOSP' 23
+- [RollPacker](https://www.usenix.org/conference/nsdi26/presentation/gao-wei): Taming Long-Tail Rollouts for RL Post-Training with Tail Batching | NSDI' 26
+- [DistRS](https://www.usenix.org/conference/nsdi26/presentation/zhu-ruidong): Disaggregated Reward Service for RLVR with Batch-Level Constraint | NSDI' 26
+- [MuxTune](https://www.usenix.org/conference/nsdi26/presentation/xue-chunyu): Efficient Multi-Task LLM Fine-Tuning in Multi-Tenant Datacenters via Spatial-Temporal Backbone Multiplexing | NSDI' 26
+- [TensorHub](https://doi.org/10.1145/3830418.3843859): Scalable and Elastic Weight Transfer for LLM RL Training | ByteDance | SOSP' 26
+- [PrefixFlow](https://arxiv.org/abs/2606.01143): Training-Time KV Caching for Schedule-Level Prefix Reuse in LLM RL Training | ATC' 26
+- [Polar](https://arxiv.org/abs/2605.24220): Rollout framework for scalable asynchronous agentic RL over arbitrary agent harnesses
+- [Libra](https://arxiv.org/abs/2606.03077): Efficient Resource Management for Agentic RL Post-Training
+- [AsyncOPD](https://arxiv.org/abs/2606.24143): A systematic study of staleness in asynchronous on-policy distillation | FuriosaAI
+- [SAO](https://arxiv.org/abs/2607.07508): Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning | Z.ai
+- [The Rollout Infrastructure Tax in Coding-Agent Reinforcement Learning](https://arxiv.org/abs/2607.01415): Comparing containers, hosted sandboxes, Kubernetes, and cloud VMs as rollout substrates
+- [SLAI T-Rex](https://arxiv.org/abs/2607.20145): Full-Parameter Post-training of the DeepSeek-V4 Family on Ascend SuperPOD
+- [AReaL-DTE](https://arxiv.org/abs/2608.00455): Sparse Policy-Weight Transfer for Online Agentic Reinforcement Learning
+- [TideRL](https://arxiv.org/abs/2608.10402): Boosting Agentic RL Goodput with Readiness-Aware Scheduling
+- [psRL](https://arxiv.org/abs/2608.25683): Efficient Training for Agentic AI via Training-Time Prefix Sharing
+- [HARTS](https://arxiv.org/abs/2608.28158): A Prefix-Sharing Training System for Agentic RL with Hybrid-Attention Models
+- [Online Draft Co-Training](https://arxiv.org/abs/2609.07108): Keeping speculative drafters aligned in Large-Scale, Long-Context RL Post-Training (NeMo-RL) | NVIDIA
+- [Miles v0.1](https://arxiv.org/abs/2609.08368): Production-Level Post-Training on SGLang rollouts with Megatron-LM/FSDP trainers | RadixArk
+- [WeightBridge](https://arxiv.org/abs/2609.25442): An Efficient Weight Transfer Library for Reinforcement Learning
+- [QwenGyre](https://arxiv.org/abs/2609.33848): An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents | Alibaba
+- [Nereus](https://arxiv.org/abs/2609.34645): Adaptive Parallelism for LLM Post-Training
+- [VenusRL](https://arxiv.org/abs/2610.03286): A Fully Disaggregated Agentic RL System with Priority Scheduling and Scalable Interaction
+- [NeMo-DCR](https://arxiv.org/abs/2610.08430): Bit-Exact Delta-Compressed Refit for Scalable Agentic RL at Trillion-Parameter Scale | NVIDIA
+- [CTRL](https://arxiv.org/abs/2611.27119): Concurrent Training and Rollout for LLM Reinforcement Learning via GPU Co-Residency
+- [KTransformers-FineTune](https://arxiv.org/abs/2612.13730): Layout-Aware and Schedule-Optimized Heterogeneous CPU-GPU MoE Fine-Tuning | KVCache.ai
+- [Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL](https://arxiv.org/abs/2612.18291): RL post-training entirely in the low-precision release format
+- [IsoExec](https://arxiv.org/abs/2612.27534): Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems
+- [Hold On Loosely](https://www.usenix.org/conference/nsdi27/presentation/ruan): Fast, Fault-Tolerant, and Cost-Efficient Reinforcement Learning over Decentralized Network | NSDI' 27
 
 </details>
 
@@ -285,6 +332,13 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [FlashDecoding++](https://arxiv.org/pdf/2311.01282.pdf): Faster Large Language Model Inference on GPUs | Tsinghua
 - [DeepSpeed-MII](https://github.com/microsoft/DeepSpeed-MII): Model Implementations for Inference (MII) ｜ Microsoft
 - [SuperServe:](https://arxiv.org/pdf/2312.16733.pdf) Fine-Grained Inference Serving for Unpredictable Workloads
+- [Attack of the Bubbles](https://www.usenix.org/conference/nsdi26/presentation/wu-tianyuan): Straggler-Resilient Pipeline Parallelism for Large Model Training | NSDI' 26
+- [EROICA](https://www.usenix.org/conference/nsdi26/presentation/guan-yu): Online Performance Troubleshooting for Large-scale Model Training | NSDI' 26
+- [FLARE](https://www.usenix.org/conference/nsdi26/presentation/cui): Anomaly Diagnostics for Divergent LLM Training in GPU Clusters of Thousand-Plus Scale | NSDI' 26
+- [Anchor](https://doi.org/10.1145/3830418.3843892): Mitigating GPU Shallow Disruptions with Decoupled Memory | SOSP' 26
+- [Plumbline](https://arxiv.org/abs/2611.13393): When the Loss Lies, Validating LLM Training Correctly | Amazon
+- [NDB](https://www.usenix.org/conference/nsdi27/presentation/wu-hao): Practical Network Failure Debugger for Production LLM Training | NSDI' 27
+- [R2CC](https://www.usenix.org/conference/nsdi27/presentation/wang-wei): Reliable and Resilient Collective Communication for Distributed Learning | NSDI' 27
 
 </details>
 
@@ -302,7 +356,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [DistServe](https://arxiv.org/abs/2401.09670): Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving| OSDI' 24
 - [Inference without Interference](https://arxiv.org/abs/2401.11181): Disaggregate LLM Inference for Mixed Downstream Workloads
 - [APIServe](https://arxiv.org/pdf/2402.01869.pdf): Efficient API Support for Large-Language Model Inferencing
-- [FlexLLM](https://arxiv.org/abs/2402.18789): A System for Co-Serving Large Language Model Inference and Parameter-Efficient Finetuning
+- [FlexLLM](https://arxiv.org/abs/2402.18789): Token-Level Co-Serving of LLM Inference and Finetuning with SLO Guarantees | NSDI' 26
 - [DéjàVu](https://arxiv.org/abs/2403.01876): KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving
 - [Optimizing LLM Queries in Relational Workloads](https://arxiv.org/abs/2403.05821) | UCB
 - [AttentionStore:](https://arxiv.org/pdf/2403.19708.pdf) Cost-effective Attention Reuse across Multi-turn Conversations in Large Language Model Serving | NUS
@@ -366,7 +420,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [CacheBlend](https://dl.acm.org/doi/10.1145/3689031.3696098) : Fast Large Language Model Serving for RAG with Cached Knowledge Fusion | EuroSys' 25 (Best Paper)
 - [ThunderServe](https://arxiv.org/pdf/2502.09334): High-performance and Cost-efficient LLM Serving in Cloud Environments | MLSys' 25
 - [SLOs-Serve](https://arxiv.org/abs/2504.08784): Optimized Serving of Multi-SLO LLMs
-- [Tempo](https://arxiv.org/abs/2504.20068): Application-aware LLM Serving with Mixed SLO Requirements
+- [JITServe (formerly Tempo)](https://arxiv.org/abs/2504.20068): SLO-aware LLM Serving with Imprecise Request Information | NSDI' 26
 - [Hogwild! Inference](https://arxiv.org/abs/2504.06261): Parallel LLM Generation via Concurrent Attention
 - [Prism](https://arxiv.org/pdf/2505.04021): Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning | UCLA, OSDI' 26
 - [RetroInfer](https://arxiv.org/abs/2505.02922): A Vector-Storage Approach for Scalable Long-Context LLM Inference
@@ -456,7 +510,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [Demystifying the Mixture of Experts Serving Tax](https://mlsys.org/virtual/2026/oral/3764) | MLSys' 26
 - [RaidServe: High-Performance Resilient LLM Serving](https://mlsys.org/virtual/2026/oral/3856) | MLSys' 26
 - [Toward Principled LLM Safety Testing: Solving the Jailbreak Oracle Problem](https://mlsys.org/virtual/2026/oral/3739) | MLSys' 26
-- [ZeRO-Prefill](https://arxiv.org/abs/2605.02960): Zero Redundancy Overheads in MoE Prefill Serving
+- [ZeRO-Prefill](https://arxiv.org/abs/2605.02960): Zero Redundancy Overheads in MoE Prefill Serving | NSDI' 27
 - [SkyNomad](https://arxiv.org/abs/2601.06520): On Using Multi-Region Spot Instances to Minimize AI Batch Job Cost | UCB
 - [Qrita](https://arxiv.org/abs/2602.01518): High-performance Top-k and Top-p Algorithm for GPUs using Pivot-based Truncation and Selection | UCB
 - [The Time is Here for Just-in-Time Systems](https://arxiv.org/abs/2605.24096): Challenges and Opportunities for Adaptive AI/ML Serving | UCB
@@ -495,6 +549,47 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [Parrot](https://www.usenix.org/conference/osdi24/presentation/lin-chaofan): Efficient Serving of LLM-based Applications with Semantic Variable | OSDI' 24
 - [Efficiently Serving LLM Reasoning Programs with Certaindex](https://arxiv.org/pdf/2412.20993) | UCSD
 - [DroidSpeak](https://arxiv.org/abs/2411.02820): KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving
+- [ServeGen](https://www.usenix.org/conference/nsdi26/presentation/xiang-servegen): Workload Characterization and Generation of Large Language Model Serving in Production | NSDI' 26
+- [Libra](https://www.usenix.org/conference/nsdi26/presentation/ruan-libra): Flexible Request Partitioning and Scheduling for Serving Unbalanced and Dynamic LLM Workloads | NSDI' 26
+- [HydraServe](https://www.usenix.org/conference/nsdi26/presentation/lou): Minimizing Cold Start Latency for Serverless LLM Serving in Public Clouds | NSDI' 26
+- [SwiftEP](https://www.usenix.org/conference/nsdi26/presentation/li-xingyi): Accelerating MoE Inference with Buffer Fusion and TMA Offloading | NSDI' 26
+- [PlanetServe](https://www.usenix.org/conference/nsdi26/presentation/fang): A Decentralized, Scalable, and Privacy-Preserving Overlay for Democratizing Large Language Model Serving | NSDI' 26
+- [ZipLLM](https://www.usenix.org/conference/nsdi26/presentation/wang-zirui): Efficient LLM Storage via Model-Aware Synergistic Data Deduplication and Compression | NSDI' 26
+- [Taming Inference Workloads at Global Scale](https://doi.org/10.1145/3830418.3843855): Foundation Model Serving in Amazon Bedrock | AWS | SOSP' 26
+- [Janus](https://doi.org/10.1145/3830418.3843867): Multi-LLM Serving at Production Scale | PKU/JD | SOSP' 26
+- [ACDC](https://doi.org/10.1145/3830418.3843877): Characterizing and Optimizing Offline LLM Inference in Production | Alibaba | SOSP' 26
+- [LLM-42](https://doi.org/10.1145/3830418.3843901): Enabling Determinism in LLM Inference with Verified Speculation | Microsoft | SOSP' 26
+- [LMTracer](https://doi.org/10.1145/3830418.3843871): Fine-Grained and Real-Time Performance Profiling for Production LLM Systems | SOSP' 26
+- [StreamEP](https://doi.org/10.1145/3830418.3843869): Straggler-Tolerant MoE Decoding without Communication Barriers | SOSP' 26
+- [MeshRT](https://doi.org/10.1145/3830418.3843856): Compile-Time Governed Wafer-Scale Runtime for Low-Latency High-Throughput Inference | SOSP' 26
+- [Wavel](https://doi.org/10.1145/3830418.3843884): A Fast and Efficient Compilation System for Wafer-Scale Accelerators | SOSP' 26
+- [Sandhi](https://doi.org/10.1145/3830418.3843911): Fine-Grained Merging for Memory Efficient Multi-Model Serving | SOSP' 26
+- [Beyond Utilization](https://doi.org/10.1145/3830418.3843913): Energy-Conscious GPU Sharing for Inference Serving | SOSP' 26
+- [TensorDex](https://doi.org/10.1145/3830418.3843872): A Compact, Tensor-Centric Storage System for Modern AI Models | SOSP' 26
+- [ELDR](https://arxiv.org/abs/2607.00466): Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving | Microsoft | ATC' 26
+- [ARK](https://arxiv.org/abs/2610.41160): Avoiding Routing Collisions for KV Cache Transfer in Disaggregated LLM Inference | SIGCOMM' 26
+- [Ekka](https://arxiv.org/abs/2606.04594): Automated Diagnosis of Silent Errors in LLM Inference | UW | ICML' 26
+- [TokenRouter](https://arxiv.org/abs/2610.12242): Efficient Serving System for Token-Level LLM Routing | Tsinghua | NeurIPS' 26
+- [JetSpec](https://arxiv.org/abs/2606.18394): Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting
+- [The Serialized Bridge](https://arxiv.org/abs/2606.23969): Understanding and Recovering LLM Serving Performance under Blackwell GPU Confidential Computing
+- [Moebius](https://arxiv.org/abs/2606.26607): Serving Mixture-of-Expert Models with Seamless Runtime Parallelism Switch
+- [Lynx](https://arxiv.org/abs/2607.01831): Progressive Speculative Quantization for accelerating KV Transfer in Long-Context Inference
+- [Full-Pipeline Inference Optimization for MiMo-V2.5 Series](https://arxiv.org/abs/2607.13095): Pushing Hybrid SWA Efficiency to the Limit | Xiaomi
+- [ExpertPlex](https://arxiv.org/abs/2607.18002): A High-Goodput Disaggregated Serving System for MoE LLMs with Adaptive Persistent Kernels
+- [AngelSpec](https://arxiv.org/abs/2607.25852): Unified training framework for MTP and block-parallel speculators towards real-world high-performance inference
+- [FlashBoot](https://arxiv.org/abs/2608.08482): Sub-Second Weight Loading for Large Models at Rack Scale
+- [A Year in LLM Serving](https://arxiv.org/abs/2608.13573): Workload Evolution, Caching and Load-Balancing from a one-year public production trace | Harvard
+- [CoRun](https://arxiv.org/abs/2608.14376): Padding is Simple and Efficient for Deterministic LLM Inference
+- [Fast Recovery for LLM Serving via Decoupled Device Memory Lifetime in Dynamo](https://arxiv.org/abs/2609.25451): Fast engine restart by decoupling GPU memory lifetime from the serving process
+- [When Fancy Eviction Fails](https://arxiv.org/abs/2609.28870): Rethinking Cache Replacement For LLM Prefix Reuse
+- [Vosti](https://arxiv.org/abs/2609.38981): Specifying, Implementing, and Verifying Deterministic LLM Inference
+- [Detent](https://arxiv.org/abs/2611.10611): Batch-Invariant LLM Serving and RL Rollouts at Near-Stock Speed
+- [PD Next](https://arxiv.org/abs/2612.26609): Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving
+- [FlashAccel](https://arxiv.org/abs/2607.10186): Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference
+- [HBF Sucks?](https://arxiv.org/abs/2608.11668): A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving
+- [Trillion-Parameter MoE in a Box](https://arxiv.org/abs/2609.15636): Decoupling Memory Provisioning with High-Bandwidth Flash
+- [RecoGEM](https://arxiv.org/abs/2611.12296): A Serving System for Production-Scale Generative Recommendation
+- [SkyVoyager](https://www.usenix.org/conference/nsdi27/presentation/li-zhifei): Using Multi-Region Spot Instances to Minimize AI Batch Job Cost | NSDI' 27
 
 </details>
 
@@ -502,7 +597,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 <summary><b>2025</b></summary>
 
 - [Supporting Our AI Overlords](https://arxiv.org/pdf/2509.00997): Redesigning Data Systems to be Agent-First | UCB
-- [Autellix](https://arxiv.org/pdf/2502.13965): An Efficient Serving Engine for LLM Agents as General Programs | UCB
+- [Agentix (formerly Autellix)](https://arxiv.org/abs/2502.13965): An Efficient Serving Engine for LLM Agents as General Programs | UCB | NSDI' 26
 - [RAGO](https://arxiv.org/abs/2503.14649v2): Systematic Performance Optimization for Retrieval-Augmented Generation Serving | ISCA'25
 - [Circinus](https://arxiv.org/abs/2504.16397): Efficient Query Planner for Compound ML Serving | UIUC
 - [Patchwork: A Unified Framework for RAG Serving](https://arxiv.org/abs/2505.07833)
@@ -546,6 +641,37 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 
 - [STI](https://arxiv.org/abs/2207.05022): Turbocharge NLP Inference at the Edge via Elastic Pipelining | ASPLOS 23
 - [LLM in a flash: Efficient Large Language Model Inference with Limited Memory](https://arxiv.org/abs/2312.11514) | Apple
+- [Cortex](https://www.usenix.org/conference/nsdi26/presentation/ruan-cortex): Achieving Low-Latency, Cost-Efficient Remote Data Access For LLM via Semantic-Aware Knowledge Caching | NSDI' 26
+- [Don't Let AI Agents YOLO Your Files](https://doi.org/10.1145/3830418.3843858): Information and Control in Agent-Native Filesystems | SOSP' 26
+- [AgileLog](https://doi.org/10.1145/3830418.3843875): A Forkable Shared Log for Agents on Data Streams | SOSP' 26
+- [Skill VM](https://doi.org/10.1145/3830418.3843874): Write Once, Run Everywhere Efficiently | SOSP' 26
+- [DeltaBox](https://arxiv.org/abs/2605.22781): Millisecond-Scale Sandbox Checkpoint and Rollback for Stateful AI Agents | ATC' 26
+- [GraphFlow](https://arxiv.org/abs/2605.22566): A Graph-Based Workflow Management for Efficient LLM-Agent Serving | ICML' 26
+- [DeepSeek Elastic Compute (DSec)](https://arxiv.org/abs/2609.22978): A Sandbox Infrastructure for Effective Agentic Training at Scale | DeepSeek
+- [Sandman](https://arxiv.org/abs/2610.39711): A Sandbox Service for Production Agentic Reinforcement Learning | Amazon
+- [TClone](https://arxiv.org/abs/2605.17320): Low-Latency Forking of Live GUI Environments for Computer-Use Agents
+- [TraceLab](https://arxiv.org/abs/2606.30560): Characterizing Coding Agent Workloads for LLM Serving | UW
+- [CacheWise](https://arxiv.org/abs/2606.16824): Understanding Workloads and Optimizing KVCache Management for Efficiently Serving LLM Coding Agents
+- [AgentSysBench](https://arxiv.org/abs/2608.15127): Characterization of Agentic Workloads and Implications for Serving Systems
+- [Understanding Agent Serving at Production Scale](https://arxiv.org/abs/2609.34432): Semantics, workflows, and infrastructure in a two-week trace of 11.7M requests
+- [Understanding KV Residency in Production-Scale Agentic LLM Workloads](https://arxiv.org/abs/2610.22863): Four Microsoft M365 workload traces spanning 121M+ model calls
+- [A Large-Scale Characterization of Human-Driven Agentic Workloads](https://arxiv.org/abs/2612.11778): 3.7 months of production traffic across 13 agent harnesses
+- [MORI](https://arxiv.org/abs/2606.00866): Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems
+- [Leyline](https://arxiv.org/abs/2606.01065): KV Cache Directives for Agentic Inference
+- [SmoothAgent](https://arxiv.org/abs/2607.00151): Efficient Long-Horizon LLM-Based Agent Serving with Lookahead Context Engineering
+- [SPORK](https://arxiv.org/abs/2607.03333): Self-Speculative Forking to Accelerate Agentic LLM Inference
+- [SMetric](https://arxiv.org/abs/2607.08565): Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling
+- [SpecBox](https://arxiv.org/abs/2607.23933): Speculative Sandbox Scheduling for Efficient LLM Agent Serving
+- [TomasuLLM](https://arxiv.org/abs/2609.38201): Out-of-Order Speculative Execution for LLM Agents
+- [When Cache Pressure Becomes a Trap](https://arxiv.org/abs/2611.02543): Metastability in Agent Serving
+- [Evolving Infra](https://arxiv.org/abs/2611.12304): Agent-Adaptive LLM Serving at Scale | MIT
+- [AgentZip](https://arxiv.org/abs/2609.11294): Memory Compression for High-Fanout Agent Sandboxes
+- [StateFork](https://arxiv.org/abs/2609.38648): Branchable Infrastructure for Agent Exploration
+- [Firepool](https://arxiv.org/abs/2611.10832): Brokering Warm GPU Capacity for Agentic and RL Workloads at LinkedIn | LinkedIn
+- [Agent libOS](https://arxiv.org/abs/2606.03895): A Runtime Substrate for Capability-Controlled Self-Evolving LLM Agents | Tsinghua
+- [CoAgent](https://arxiv.org/abs/2606.15376): Concurrency Control for Multi-Agent Systems
+- [Cordon](https://arxiv.org/abs/2606.17573): Semantic Transactions for Tool-Using LLM Agents
+- [ActPlane](https://arxiv.org/abs/2606.25189): Programmable OS-Level Policy Enforcement for Agent Harnesses
 
 </details>
 
@@ -589,7 +715,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 <details>
 <summary><b>Before 2024</b></summary>
 
-- [Fast Distributed Inference Serving for Large Language Models](https://arxiv.org/abs/2305.05920) | PKU
+- [FastServe: Fast Distributed Inference Serving for Large Language Models](https://arxiv.org/abs/2305.05920) | PKU | NSDI' 26
 - [FrugalGPT](https://arxiv.org/pdf/2305.05176.pdf): How to Use Large Language Models While Reducing Cost and Improving Performance |  Stanford
 - [H2O](https://arxiv.org/abs/2306.14048): Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models | ICML ES-FoMo Workshop 2023
 - [Inference with Reference](https://arxiv.org/abs/2304.04487): Lossless Acceleration of Large Language Models
@@ -605,6 +731,11 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [LoRAShear](https://arxiv.org/abs/2310.18356): Efficient Large Language Model Structured Pruning and Knowledge Recovery ｜ Microsoft
 - [Ring Attention](https://arxiv.org/pdf/2310.01889.pdf) with Blockwise Transformers for Near-Infinite Context | UCB
 - [Training Transformers with 4-bit Integers](https://arxiv.org/abs/2306.11987) | NeurIPS' 23
+- [BaseRT](https://arxiv.org/abs/2607.00501): LLM Inference on Apple Silicon via Native Metal
+- [FreeToken](https://arxiv.org/abs/2608.16157): Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution
+- [SSD-LLaMA](https://arxiv.org/abs/2609.18110): SSD-Native Inference for Trillion-Parameter MoE at 1+ Token/s on a Consumer PC
+- [Ostinato](https://arxiv.org/abs/2611.11533): Low-Latency CPU-GPU MoE Inference for Local Agents
+- [ESPA](https://arxiv.org/abs/2612.29160): An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices | PKU
 
 </details>
 
@@ -659,6 +790,48 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [UCCL-Tran](https://www.usenix.org/conference/osdi26/presentation/zhou-yang): An Extensible Software Transport Layer for GPU Networking | OSDI' 26
 - [CoPilotIO](https://www.usenix.org/conference/osdi26/presentation/chen-guanyi): CPU as a Co-Pilot for GPU I/O to Free GPU Compute | OSDI' 26
 
+#### Systems for Emerging Model Architectures
+
+Systems for models that break the "stateless weights + append-only KV cache" assumption: hybrid/linear and sparse attention, looped (recurrent-depth) transformers, diffusion LLMs, conditional memory, and test-time training.
+
+**Hybrid / Linear Attention**
+- [Twig](https://arxiv.org/abs/2608.01651): Parallel and Memory-Efficient Tree Speculative Decoding for Hybrid-Attention LLMs | HPCA' 27
+- [AVMP](https://arxiv.org/abs/2605.22416): Asymmetric Virtual Memory Paging for Hybrid Mamba-Transformer Inference
+- [HYPIC](https://arxiv.org/abs/2607.01299): Position-Independent Caching for Hybrid-Attention LLM Serving
+- [DeltaLog](https://arxiv.org/abs/2608.15533): Deferred Materialization of Recurrent States for Linear Attention Decoding
+- [Tail-Replay](https://arxiv.org/abs/2608.30310): Escaping the Curse of Linear Attention in Prefix Caching for Hybrid LLMs
+- [SuffixReplay](https://arxiv.org/abs/2609.33477): Prefix Caching via Suffix Replay for Hybrid LLMs without recurrent-state checkpoints
+- [HiState](https://arxiv.org/abs/2610.41508): Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads
+- [Architecture-aware Kimi Delta Attention Inference on AMX CPUs](https://arxiv.org/abs/2612.12960): CPU kernels for KDA prefill and decode
+
+**Sparse Attention**
+- [FlashMemory-DeepSeek-V4](https://arxiv.org/abs/2606.09079): Lightning Index Ultra-Long Context via Lookahead Sparse Attention | Tencent
+- [SAC](https://arxiv.org/abs/2606.19746): Disaggregated KV Cache System for Sparse Attention LLMs with CXL
+- [HiSparse](https://arxiv.org/abs/2608.07009): Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management
+- [OasisKV](https://arxiv.org/abs/2608.08097): Scaling In-Decode KV Cache Beyond HBM with Lookahead Sparse Prefetching | Microsoft
+- [FlashPrefill V2](https://arxiv.org/abs/2608.19758): Block-Sparse Prefill Attention for Long-Context LLM Serving | Tencent
+- [MFlashKV](https://arxiv.org/abs/2612.09588): LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving | MiniMax
+
+**Looped / Recurrent-Depth Transformers**
+- [Continuous Depth Batching](https://arxiv.org/abs/2608.09444): Depth-adaptive Inference of Looped Language Models
+- [LoopKV](https://arxiv.org/abs/2611.04137): Loop-Aware KV Cache Compression for Serving Looped Transformers
+- [What Sets the Serving Speed of Looped Language Models?](https://arxiv.org/abs/2611.05150): Measurements and Optimizations Graded by Exactness
+- [MixLoop](https://arxiv.org/abs/2612.15467): Mixed-Depth Serving of Looped Language Models via Model-System Co-Design | Amazon
+- [LoopServe](https://arxiv.org/abs/2612.20507): Efficient Serving of Looped Language Models at Loop-Step Granularity
+
+**Diffusion LLMs**
+- [Optimus](https://arxiv.org/abs/2605.24832): Elastic Decoding for Efficient Diffusion LLM Serving
+- [TeDiServe](https://arxiv.org/abs/2606.29094): High SLO Attainment Serving for Diffusion Language Models
+- [Sangam](https://arxiv.org/abs/2607.04206): Efficiently Serving Diffusion LLMs with the AR Stack
+- [Serving Masked Diffusion LLMs](https://arxiv.org/abs/2608.23807): Characterization and Design Principles from Real Hardware
+- [GroupKV](https://arxiv.org/abs/2609.17573): Hierarchical KV Cache Management for Long-Context Diffusion LLM Inference
+- [Sillage](https://arxiv.org/abs/2612.10463): Fast Serving of Block-Diffusion Mixture-of-Experts Language Models
+- [ChronoServe](https://arxiv.org/abs/2612.21600): High-Throughput Serving for Block-Diffusion Large Language Models
+
+**Conditional Memory / Test-Time Training**
+- [RW-TTT](https://arxiv.org/abs/2605.28053): Batched Serving for Request-Owned Test-Time Training State
+- [GateRQ](https://arxiv.org/abs/2610.35985): Per-Lookup Precision for Quantized Conditional Memory (Engram) in LLMs
+
 ### Multi-Modal Training Systems
 - [DISTMM](https://www.usenix.org/conference/nsdi24/presentation/huang): Accelerating distributed multimodal model training | NSDI' 24
 - [Optimus:](https://www.arxiv.org/abs/2408.03505) Accelerating Large-Scale Multi-Modal LLM Training by Bubble Exploitation
@@ -667,6 +840,9 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [PipeWeaver](https://arxiv.org/abs/2504.14145): Addressing Data Dynamicity in Large Multimodal Model Training with Dynamic Interleaved Pipeline | SJTU
 - [MegaScale-Omni](https://dl.acm.org/doi/10.1145/3767295.3803587): A Hyper-Scale, Workload-Resilient System for MultiModal LLM Training in Production | EuroSys' 26
 - [Entrain](https://arxiv.org/abs/2605.27918): Addressing Variable Heterogeneity in Distributed Multimodal Training | UMich
+- [LongLive-2.0](https://arxiv.org/abs/2605.18739): An NVFP4 Parallel Infrastructure for Long Video Generation (training and inference) | NVIDIA
+- [PULSE](https://arxiv.org/abs/2606.19163): Training Acceleration for Large Diffusion Models with Automatic Pipeline Parallelism | ICDCS' 26
+- [Zellige](https://arxiv.org/abs/2608.01150): Moldable Sequence Placement for Mixed Image-Video DiT Training
 
 ### Multi-Modal Serving Systems
 - [xDiT](https://arxiv.org/abs/2411.01738): an Inference Engine for Diffusion Transformers (DiTs) with Massive Parallelism
@@ -705,7 +881,42 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [SwiftFusion](https://arxiv.org/abs/2601.20273): Scalable Sequence Parallelism for Distributed Inference of Diffusion Transformers on GPUs | Univ. of Toronto
 - [d3LLM](https://arxiv.org/abs/2601.07568): Ultra-Fast Diffusion LLM using Pseudo-Trajectory Distillation | UCSD
 - [VLA-Perf](https://arxiv.org/abs/2602.18397): Demystifying VLA Inference Performance | Stanford
+- [DiFlow](https://doi.org/10.1145/3830418.3843880): A System for Micro-Serving Text-to-image Diffusion Workflows | HKUST/Alibaba | SOSP' 26
+- [Scalable Context Orchestration for Serving LLMs Over Voice](https://doi.org/10.1145/3830418.3843860): Context-management middleware for voice LLM services | SOSP' 26
+- [M*](https://arxiv.org/abs/2606.12688): A Modular, Extensible, Serving System for Multimodal Models
+- [GF-DiT](https://arxiv.org/abs/2606.13501): Scheduling Parallelism for Diffusion Transformer Serving
+- [TurboServe](https://arxiv.org/abs/2606.19271): Serving Streaming Video Generation Efficiently and Economically | Tsinghua
+- [OmniCast](https://arxiv.org/abs/2606.22983): Interaction-Aware Serving for Real-Time Omni-Modal LLMs
+- [Sol Video Inference Engine](https://arxiv.org/abs/2606.23743): Agent-Native Full-Stack Acceleration Framework for Efficient Video Generation
+- [Metronome](https://arxiv.org/abs/2607.02640): Bound the Cache, Keep the Beat for Real-Time Interaction Model Serving
+- [HorizonServe](https://arxiv.org/abs/2608.01785): Coordinating Request Scheduling with GPU Sharing for Omni-Model Serving
+- [Runway Characters](https://arxiv.org/abs/2611.05642): Serving a 57B Video Diffusion Transformer for Real-Time Conversation | Runway
+- [Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones](https://arxiv.org/abs/2612.21977): Fully on-device MiniCPM-o 4.5 inference on Snapdragon 8 Elite
+- [BabelFish](https://arxiv.org/abs/2612.30159): Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real WANs
+- [Communication-Efficient Distributed Inference for Video Diffusion Models with Latent Parallelism](https://www.usenix.org/conference/nsdi27/presentation/wu-zhiyuan) | NSDI' 27
+- [LatentStore](https://www.usenix.org/conference/nsdi27/presentation/wang-zirui): An Efficient Latent-First Storage System for AI-Generated Images | NSDI' 27
 
+### World Model & Embodied AI Systems
+
+**Interactive World Models**
+- [Stateful Worlds, Stateless Elasticity](https://arxiv.org/abs/2607.10389): Exact-State Serving for Interactive World Models
+- [Reflex](https://arxiv.org/abs/2612.05223): Serving Interactive World Models in Real Time
+- [TeleServe](https://arxiv.org/abs/2612.08979): Serving Interactive Action-Conditioned World Models for Fast Visual Responses
+- [Characterizing Responsiveness in Interactive World Model Serving](https://arxiv.org/abs/2612.25931): Action-to-frame latency and throughput of four open models on H100
+- [CueKernel](https://arxiv.org/abs/2612.30404): Ahead-of-Time Scheduling for Real-Time Action-Conditioned World Models
+
+**Robotics / Vision-Language-Action (VLA)**
+- [Linux AGX](https://doi.org/10.1145/3830418.3843893): An Adaptive GPU eXtension to Linux Fair Scheduling for Physical AI and Robotic Systems | SOSP' 26
+- [Beyond LLM Serving](https://arxiv.org/abs/2610.05062): Characterizing Vision-Language-Action Workloads for Embodied AI System Design | ASPLOS' 27
+- [ROSA](https://arxiv.org/abs/2607.01088): A Robotics Foundation Model Serving System for Robot Factories
+- [Embodied.cpp](https://arxiv.org/abs/2607.02501): A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots
+- [JoyNexus](https://arxiv.org/abs/2607.16074): Service-Oriented Multi-Tenant Post-Training for VLA Models
+- [Armory](https://arxiv.org/abs/2608.00337): Action Chunk Scheduling for Batched Robot Policy Serving
+- [PhyAI](https://arxiv.org/abs/2608.03682): Real-Time Physical AI at the Edge, Scalable Rollouts in the Cloud
+- [Robion](https://arxiv.org/abs/2609.12075): Efficient Vision-Language-Action Management and Serving for Robot Factories
+- [VLALagBench](https://arxiv.org/abs/2611.03103): Understanding When and Why VLA Inference Latency Matters
+- [MotionServe](https://arxiv.org/abs/2611.30083): Efficient Multi-Robot Serving by Exploiting Robot Execution Slack
+- [RONDO](https://arxiv.org/abs/2612.00673): Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving
 
 ## LLM for Systems
 - [Large Language Models for Compiler Optimization](https://arxiv.org/abs/2309.07062)
@@ -733,9 +944,19 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [SOL-ExecBench](https://arxiv.org/abs/2603.19173): Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits | UW
 - [FastKernels](https://arxiv.org/abs/2605.23215): Benchmarking GPU Kernel Generation in Production | CMU
 - [CUCo](https://arxiv.org/abs/2603.02376): An Agentic Framework for Compute and Communication Co-design | UT Austin
-- [ARGUS](https://arxiv.org/abs/2604.18616): Agentic GPU Optimization Guided by Data-Flow Invariants | Stanford
+- [Ave (formerly ARGUS)](https://arxiv.org/abs/2604.18616): Guiding Agentic GPU Optimization Using Data-Flow Invariants | Stanford | SOSP' 26
 - [ECO](https://www.usenix.org/conference/osdi26/presentation/lin-hannah): An AI-Driven Code Efficiency Optimizer for Warehouse Scale Computers | OSDI' 26
 - [SMARTTalk](https://www.usenix.org/conference/osdi26/presentation/akewar): Teaching SMART Logs to Talk to LLMs | OSDI' 26
+- [TuxBot](https://doi.org/10.1145/3830418.3843885): Semantic-Aware Online OS Tuning with LLMs | SOSP' 26
+- [Vulcan](https://arxiv.org/abs/2512.25065): Instance-specialized, Verifiable Systems Heuristics Through LLM-driven Search | UT Austin | EuroSys' 27
+- [SpecGen](https://arxiv.org/abs/2606.17518): Accelerating Agentic Kernel Optimization with Speculative Generation
+- [The Correctness Illusion in LLM-Generated GPU Kernels](https://arxiv.org/abs/2606.20128): Fuzzing shows fixed-shape benchmark checks pass buggy kernels
+- [MaxKernel](https://arxiv.org/abs/2609.04523): Agentic Kernel Generation for TPUs | Google
+- [ATTUNE](https://arxiv.org/abs/2610.17528): Agentic Throughput Tuning for LLM Training | Amazon
+- [SpecPilot](https://arxiv.org/abs/2611.02501): Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding
+- [ForgeKernel](https://arxiv.org/abs/2611.04998): Self-Evolving GPU Kernels Catching and Surpassing Experts and Agents
+- [μSmith](https://arxiv.org/abs/2612.02898): An Agentic Factory for the Fastest Specialized LLM Serving Engines
+- [WeaveLayer](https://arxiv.org/abs/2612.03253): A General-Purpose Inference Framework Designed to Be Built by Coding Agents
 
 - [CacheMind: From Miss Rates to Why -- Natural-Language, Trace-Grounded Reasoning for Cache Replacement](https://arxiv.org/abs/2602.12422): Conversational, retrieval-augmented reasoning over CPU cache traces to explain cache-replacement behavior | ASPLOS' 26
 - [CACHEFORGE: LLM-Guided End-to-End Generative Cache Replacement Policy for Performance and Hardware Efficiency](https://arxiv.org/abs/2610.07668): Hardware-aware iterative generation and evaluation of C++ CPU cache-replacement policies using an LLM and CRC-2 ChampSim | arXiv preprint, 2026
@@ -837,6 +1058,12 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [Kimi K2: Open Agentic Intelligence](https://arxiv.org/abs/2507.20534) – Moonshot AI (Jul 2025)
 - [GPT-oss-120b & GPT-oss-20b Model Card](https://cdn.openai.com/pdf/419b6906-9da6-406c-a19d-1bb078ac7637/oai_gpt-oss_model_card.pdf) – OpenAI (Aug 2025)
 - [GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models](https://arxiv.org/abs/2508.06471) – Zhipu AI (Aug 2025)
+- [Qwen3-Omni Technical Report](https://arxiv.org/abs/2509.17765) – Alibaba (Sep 2025)
+- [Qwen3-VL Technical Report](https://arxiv.org/abs/2511.21631) – Alibaba (Nov 2025)
+- [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://arxiv.org/abs/2512.02556) – DeepSeek (Dec 2025)
+- [Olmo 3](https://arxiv.org/abs/2512.13961) – Ai2 (Dec 2025)
+- [INTELLECT-3: Technical Report](https://arxiv.org/abs/2512.16144) – Prime Intellect (Dec 2025)
+- [NVIDIA Nemotron 3: Efficient and Open Intelligence](https://arxiv.org/abs/2512.20856) – NVIDIA (Dec 2025)
 
 </details>
 
@@ -848,11 +1075,47 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [Ministral 3](https://arxiv.org/abs/2601.08584) – Mistral AI (Jan 2026)
 - [TranslateGemma Technical Report](https://arxiv.org/abs/2601.09012) – Google / DeepMind (Jan 2026)
 - [Qwen3-ASR Technical Report](https://arxiv.org/abs/2601.21337) – Alibaba (Jan 2026)
+- [MiMo-V2-Flash Technical Report](https://arxiv.org/abs/2601.02780) – Xiaomi (Jan 2026)
+- [LongCat-Flash-Thinking-2601 Technical Report](https://arxiv.org/abs/2601.16725) – Meituan (Jan 2026)
 - [GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763) – Zhipu AI (Feb 2026)
 - [Qwen3-Coder-Next Technical Report](https://arxiv.org/abs/2603.00729) – Alibaba (Feb 2026)
+- [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/abs/2602.02276) – Moonshot AI (Feb 2026)
+- [Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters](https://arxiv.org/abs/2602.10604) – StepFun (Feb 2026)
+- [Arcee Trinity Large Technical Report](https://arxiv.org/abs/2602.17004) – Arcee AI (Feb 2026)
+- [Composer 2 Technical Report](https://arxiv.org/abs/2603.24477) – Cursor (Mar 2026)
 - [Qwen3.5-Omni Technical Report](https://arxiv.org/abs/2604.15804) – Alibaba (Apr 2026)
 - [Nemotron 3 Nano Omni: Efficient and Open Multimodal Intelligence](https://arxiv.org/abs/2604.24954) – NVIDIA (Apr 2026)
+- [Nemotron 3 Super: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning](https://arxiv.org/abs/2604.12374) – NVIDIA (Apr 2026)
+- [An Engineering Journey Training Large Language Models at Scale on Alps: The Apertus Experience](https://arxiv.org/abs/2604.12973) – Swiss AI Initiative (Apr 2026)
+- [GPT-5.5 System Card](https://deploymentsafety.openai.com/gpt-5-5) – OpenAI (Apr 2026)
+- [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348) – DeepSeek (Apr 2026)
 - [Granite Embedding Multilingual R2 Models](https://arxiv.org/abs/2605.13521) – IBM (May 2026)
+- [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](https://arxiv.org/abs/2605.26494) – MiniMax (May 2026)
+- [Laguna M.1/XS.2 Technical Report](https://arxiv.org/abs/2605.27605) – Poolside (May 2026)
+- [Nemotron 3 Ultra: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning](https://arxiv.org/abs/2606.15007) – NVIDIA (Jun 2026)
+- [Ling and Ring 2.6 Technical Report: Efficient and Instant Agentic Intelligence at Trillion-Parameter Scale](https://arxiv.org/abs/2606.15079) – Ant Group (Jun 2026)
+- [Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity](https://arxiv.org/abs/2607.00248) – ByteDance (Jul 2026)
+- [Gemma 4 Technical Report](https://arxiv.org/abs/2607.02770) – Google / DeepMind (Jul 2026)
+- [Solar Open 2 Technical Report](https://arxiv.org/abs/2607.20062) – Upstage (Jul 2026)
+- [Kimi K3: Open Frontier Intelligence](https://arxiv.org/abs/2607.24653) – Moonshot AI (Jul 2026)
+- [DiffusionGemma Technical Report](https://arxiv.org/abs/2608.00146) – Google / DeepMind (Aug 2026)
+- [K-EXAONE 2.0 Technical Report](https://arxiv.org/abs/2608.04505) – LG AI Research (Aug 2026)
+- [Motif 3: Technical Report](https://arxiv.org/abs/2608.09119) – Motif Technologies (Aug 2026)
+- [Macaron-V1: Towards Open Continual Learning with Self-Improvement and Mixture-of-LoRA](https://arxiv.org/abs/2608.09819) – Mind Lab (Aug 2026)
+- [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](https://arxiv.org/abs/2608.30320) – Alibaba (Aug 2026)
+- [StepAudio 3 Realtime Technical Report](https://arxiv.org/abs/2609.14005) – StepFun (Sep 2026)
+- [Hunyuan-A13B Technical Report](https://arxiv.org/abs/2609.27284) – Tencent (Sep 2026)
+- [MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement](https://arxiv.org/abs/2610.11959) – Xiaomi (Oct 2026)
+- [Apertus 1.5: From Open Text Models to Open Multimodal Reasoners](https://arxiv.org/abs/2610.15542) – Swiss AI Initiative (Oct 2026)
+- [Claude Fable 5.2 and Mythos 5.2 System Card](https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card) – Anthropic (Nov 2026)
+- [Gemini 4 Carbon Model Card](https://deepmind.google/models/model-cards/gemini-4-carbon/) – Google / DeepMind (Nov 2026)
+- [K2-Horizon: A Frontier Fleet of Open Source Language Models](https://arxiv.org/abs/2611.21003) – Institute of Foundation Models (Nov 2026)
+- [TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks](https://arxiv.org/abs/2611.22115) – XingChen-AGI (Nov 2026)
+- [Beam Model Technical Report](https://arxiv.org/abs/2611.26358) – Reflection AI (Nov 2026)
+- [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821) – Shanghai AI Lab (Nov 2026)
+- [GPT-6.3 Astra System Card](https://deploymentsafety.openai.com/gpt-6-3-astra) – OpenAI (Dec 2026)
+- [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://arxiv.org/abs/2612.11484) – MiniMax (Dec 2026)
+- [Claude Opus 5.6 and Claude Sonnet 5.6 System Card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) – Anthropic (Dec 2026)
 
 </details>
 
@@ -933,7 +1196,7 @@ See the **[full NeurIPS 2025 collection](neurips25-mlsys/)** for detailed catego
 - [Challenges and Applications of Large Language Models](https://arxiv.org/pdf/2307.10169.pdf)
 - [Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models](https://arxiv.org/abs/2401.00625)
 - [Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems](https://arxiv.org/abs/2312.15234)
-
+- [Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cache Optimization](https://arxiv.org/abs/2607.08057) | ACL' 26 Findings
 
 ## LLM Benchmark / Leaderboard ? Traces
 -  [LLM Energy Leaderboard](https://ml.energy/leaderboard) | Umich
@@ -947,10 +1210,9 @@ See the **[full NeurIPS 2025 collection](neurips25-mlsys/)** for detailed catego
 -  [DriftBench: Measuring and Predicting Infrastructure Drift in LLM Serving Systems](https://mlsys.org/virtual/2026/oral/3799) | MLSys' 26
 -  [Charon: A Unified Simulator for LLM Training and Inference](https://mlsys.org/virtual/2026/poster/3638) | MLSys' 26
 -  [ProfInfer: eBPF-based Fine-Grained LLM Inference Profiler](https://mlsys.org/virtual/2026/oral/3740) | MLSys' 26
- 
-
-
-
+-  [Frontier](https://arxiv.org/abs/2605.21312): Towards Comprehensive and Accurate LLM Inference Simulation
+-  [XPerf](https://arxiv.org/abs/2608.20370): Benchmarking LLM Serving Systems for Agentic AI Workloads
+-  [AgentReplay](https://arxiv.org/abs/2609.32283): Token-Wise Trace Replay for Fair Serving System Performance Benchmarking
 
 ## Related ML Readings
 - [Large Transformer Model Inference Optimization](https://lilianweng.github.io/posts/2023-01-10-inference-optimization/)
