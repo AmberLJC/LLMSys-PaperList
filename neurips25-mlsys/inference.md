@@ -188,6 +188,14 @@ A curated list of NeurIPS 2025 papers focused on efficient LLM inference, servin
 
 ---
 
+#### Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals
+
+- **Link:** [arXiv:2502.01025](https://arxiv.org/abs/2502.01025) | [Code](https://github.com/ruoyuxie/when-to-stop) | [Project](https://royxie.com/when-to-stop-project/)
+- **Authors:** Roy Xie, Junlin Wang, Paul Rosu, Chunyuan Deng, Bolun Sun, Zihao Lin, Bhuwan Dhingra (Duke University)
+- **Summary:** Introduces a dynamic context cutoff method that probes latent sufficiency signals in specific attention heads so LLMs terminate reading input context once required evidence has been captured. Evaluated across 6 QA datasets (up to 40K tokens) on LLaMA, Qwen, and Mistral models (1B–70B), it achieves +3.4% accuracy with a 1.33× average token reduction.
+
+---
+
 ## 3. Algorithm
 
 ### 3.1 Inference-Time Optimization
