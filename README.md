@@ -541,6 +541,7 @@ The fastest-rising techniques by share of the year's papers: **agentic / multi-a
 - [MOSAIC](https://arxiv.org/abs/2610.25431): Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers — learns per-layer KV-cache budgets for token-eviction methods via multi-objective NAS
 - [LoopDuet](https://arxiv.org/abs/2611.07211): Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers | [Code](https://github.com/ZhixuDu/LoopDuet) | Duke
 - [The FastPath Agentic Recipe: 50% More Agents and 60% More Throughput at Equal P90 Interactivity on Stock SGLang](https://doi.org/10.5281/zenodo.24457433): Measurement of six existing SGLang flags (FP8 KV cache and HiCache) on the published InferenceX H200 agent cell | Zenodo 2026, FastPathLabs
+- [The FastPath KV-Cost Router](https://doi.org/10.5281/zenodo.24712130): Measurement of request routing by estimated time to first token, with a gateway hold, against llm-d, the vLLM router, the SGLang router and NVIDIA Dynamo on stock vLLM | Zenodo 2026, FastPathLabs
 
 #### Agent Systems
 
