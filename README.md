@@ -821,6 +821,7 @@ Systems for models that break the "stateless weights + append-only KV cache" ass
 - [What Sets the Serving Speed of Looped Language Models?](https://arxiv.org/abs/2611.05150): Measurements and Optimizations Graded by Exactness
 - [MixLoop](https://arxiv.org/abs/2612.15467): Mixed-Depth Serving of Looped Language Models via Model-System Co-Design | Amazon
 - [LoopServe](https://arxiv.org/abs/2612.20507): Efficient Serving of Looped Language Models at Loop-Step Granularity
+- [ROLM](https://arxiv.org/abs/2612.46794): Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models | [Code](https://github.com/ZhixuDu/ROLM) | Duke
 
 **Diffusion LLMs**
 - [Optimus](https://arxiv.org/abs/2605.24832): Elastic Decoding for Efficient Diffusion LLM Serving
